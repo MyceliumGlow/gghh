@@ -1,0 +1,6 @@
+{
+  "name": "LoomRP",
+  "description": "Local-first AI roleplay studio with character cards, personas, model presets, and multi-provider streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
